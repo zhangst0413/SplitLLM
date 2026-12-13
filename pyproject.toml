@@ -1,0 +1,29 @@
+[project]
+name = "splitllm"
+version = "0.1.0"
+description = "按语义切分文档：大模型给切分锚点，代码精确落回原文"
+readme = "README.md"
+authors = [
+    { name = "zhangst0413", email = "zhangst0413@qq.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=3.68.0",
+]
+
+[project.scripts]
+splitllm = "splitllm.cli:main"
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
