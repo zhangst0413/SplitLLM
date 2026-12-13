@@ -3,13 +3,29 @@ name = "splitllm"
 version = "0.1.0"
 description = "按语义切分文档：大模型给切分锚点，代码精确落回原文"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["chunking", "rag", "markdown", "llm", "semantic-split"]
 authors = [
     { name = "zhangst0413", email = "zhangst0413@qq.com" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Typing :: Typed",
+]
 dependencies = [
     "openai>=3.68.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/zhangst0413/SplitLLM"
+Repository = "https://github.com/zhangst0413/SplitLLM"
 
 [project.scripts]
 splitllm = "splitllm.cli:main"
